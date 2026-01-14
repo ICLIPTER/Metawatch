@@ -29,7 +29,6 @@ const Navbar = () => {
     }
     setLastScrollY(currentScrollY);
   }, [currentScrollY, lastScrollY]);
-  
 
   useEffect(() => {
     gsap.to(navContainerRef.current, {
